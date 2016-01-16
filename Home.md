@@ -1,2 +1,2 @@
-###Welcome to the SimpleProgrammerJ wiki!
+##Welcome to the SimpleProgrammerJ wiki!
     
